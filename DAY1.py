@@ -1,0 +1,1 @@
+print("HELLO ! DAY 1 PYMC STREAK STARTED")
